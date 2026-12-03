@@ -1,4 +1,4 @@
-FROM pangeo/pangeo-notebook:2026.10.21
+FROM pangeo/pangeo-notebook:2026.12.03
 
 LABEL org.opencontainers.image.source="https://github.com/nasa-impact/pangeo-notebook-veda-image"
 
