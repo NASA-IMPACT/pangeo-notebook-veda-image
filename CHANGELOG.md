@@ -8,6 +8,17 @@
 
 ### Removed
 
+## [2026.13.03-v1] - 2026-12-08
+
+### Changed
+
+- Base docker image updated to `pangeo/pangeo-notebook:2026.12.03` [#86](https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/86) which includes Panel security fix and library for reading JPEG 2000.
+
+### Removed
+
+- Removed packages that are already included in pangeo-notebook [#83](https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/pull/83)
+
+
 ## [2026.10.21-v1] - 2026-10-16
 
 ### Changed
@@ -90,7 +101,8 @@
 
 Initial release
 
-[Unreleased]: <https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/compare/2026.10.21-v1..main>
+[Unreleased]: <https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/compare/2026.12.03-v1..main>
+[2026.12.03-v1]: <https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/compare/2026.12.03-v1..2026.10.21-v1>
 [2026.10.21-v1]: <https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/compare/2026.06.04-v1..2026.10.21-v1>
 [2026.06.04-v1]: <https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/compare/2025.12.30-v1..2026.06.04-v1>
 [2025.12.30-v1]: <https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/compare/2025.08.14-v2..2025.12.30-v1>
