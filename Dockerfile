@@ -1,6 +1,6 @@
 FROM pangeo/pangeo-notebook:2026.12.03
 
-LABEL org.opencontainers.image.source="https://github.com/nasa-impact/pangeo-notebook-veda-image"
+LABEL org.opencontainers.image.source="https://github.com/team-odsi/pangeo-notebook-veda-image"
 
 USER ${NB_USER}
 
