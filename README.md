@@ -4,7 +4,7 @@ Docker image based on pangeo-notebook used on VEDA JupyterHub.
 
 ## What's in the image
 
-The image builds off a particular tagged version of the [pangeo-notebook image](https://github.com/pangeo-data/pangeo-docker-images/tree/master/pangeo-notebook). Which tag in particular is specified in [the first line of the Dockerfile](https://github.com/NASA-IMPACT/pangeo-notebook-veda-image/blob/main/Dockerfile#L1). You can figure out which packages are included in that version of pangeo-notebook image by checking the [environment.yml](https://github.com/pangeo-data/pangeo-docker-images/blob/master/pangeo-notebook/environment.yml) and the exact versions by checking [packages.txt](https://github.com/pangeo-data/pangeo-docker-images/blob/master/pangeo-notebook/packages.txt).
+The image builds off a particular tagged version of the [pangeo-notebook image](https://github.com/pangeo-data/pangeo-docker-images/tree/master/pangeo-notebook). Which tag in particular is specified in [the first line of the Dockerfile](https://github.com/team-odsi/pangeo-notebook-veda-image/blob/main/Dockerfile#L1). You can figure out which packages are included in that version of pangeo-notebook image by checking the [environment.yml](https://github.com/pangeo-data/pangeo-docker-images/blob/master/pangeo-notebook/environment.yml) and the exact versions by checking [packages.txt](https://github.com/pangeo-data/pangeo-docker-images/blob/master/pangeo-notebook/packages.txt).
 
 The image adds additional packages and environment variables specified in [environment.yml](environment.yml) without updating the existing libraries included in the default pangeo-notebook image.
 
